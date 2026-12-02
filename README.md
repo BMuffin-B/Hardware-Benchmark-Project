@@ -82,6 +82,12 @@ The page has four tabs at the top: **Best value for your budget** (headline pick
 In the first tab, "Where does a part stand against the competition?" shows a part's speed rank among all released parts, the low / average / high
 range, a score per kind of task, and the spread of its real Blender runs.
 
+## Live app
+
+**https://hardware-benchmark-dashboard.streamlit.app/** (Streamlit Community Cloud, deployed from `main`, reads the class
+MySQL database). Every push to `main` redeploys it. If nobody has opened it for a while it sleeps; the link then shows
+a button to wake it, which takes about a minute.
+
 ## Cloud database (bonus, Stage 2)
 
 The dashboard reads the class MySQL database when `.streamlit/secrets.toml` has the five `DB_` values, and the local
