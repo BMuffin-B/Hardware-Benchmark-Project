@@ -1,0 +1,124 @@
+{
+  "source": "Blender Open Data",
+  "url": "https://opendata.blender.org/snapshots/opendata-latest.zip",
+  "licence": "CC0 1.0 Universal (see LICENSE.txt)",
+  "snapshot_file": "opendata-latest.zip",
+  "snapshot_sha256": "38cf63652404a76d296d6b26ceeff325f93c2de1525b27a01e34f5249c3253f9",
+  "jsonl_in_zip": "opendata-2026-11-30-000000+0000.jsonl",
+  "downloaded": "2026-11-30",
+  "blender_version": "4.5.x",
+  "filters": [
+    "schema v4",
+    "Blender 4.5.x",
+    "exactly one compute device",
+    "device in DEVICE_MAP",
+    "all three scenes present with samples_per_minute > 0"
+  ],
+  "score": "per run: sum of samples_per_minute for monster, junkshop, classroom; per part: median of runs",
+  "records_kept": 9390,
+  "per_part": {
+    "nv-rtx5090": {
+      "runs": 1556,
+      "median": 14966.13,
+      "min": 7044.96,
+      "max": 17876.97
+    },
+    "nv-rtx5080": {
+      "runs": 1432,
+      "median": 9138.16,
+      "min": 451.47,
+      "max": 10538.76
+    },
+    "nv-rtx5070": {
+      "runs": 914,
+      "median": 6173.52,
+      "min": 1557.57,
+      "max": 7249.31
+    },
+    "nv-rtx4090": {
+      "runs": 527,
+      "median": 11061.46,
+      "min": 3247.95,
+      "max": 12408.02
+    },
+    "amd-rx9070xt": {
+      "runs": 676,
+      "median": 3279.21,
+      "min": 2132.76,
+      "max": 3895.57
+    },
+    "amd-rx9070": {
+      "runs": 90,
+      "median": 2840.49,
+      "min": 2479.32,
+      "max": 3346.98
+    },
+    "amd-rx9060xt16": {
+      "runs": 213,
+      "median": 1615.0,
+      "min": 403.19,
+      "max": 1834.87
+    },
+    "amd-rx7900xtx": {
+      "runs": 219,
+      "median": 4340.49,
+      "min": 2610.17,
+      "max": 4910.68
+    },
+    "intel-ultra9-285k": {
+      "runs": 280,
+      "median": 562.02,
+      "min": 158.26,
+      "max": 702.4
+    },
+    "intel-ultra7-265k": {
+      "runs": 280,
+      "median": 477.95,
+      "min": 237.85,
+      "max": 558.52
+    },
+    "intel-i9-14900k": {
+      "runs": 275,
+      "median": 507.54,
+      "min": 191.55,
+      "max": 638.27
+    },
+    "amd-r9-9950x3d": {
+      "runs": 1290,
+      "median": 663.5,
+      "min": 21.91,
+      "max": 832.99
+    },
+    "amd-r7-9800x3d": {
+      "runs": 1084,
+      "median": 333.9,
+      "min": 51.85,
+      "max": 424.25
+    },
+    "amd-r7-7800x3d": {
+      "runs": 362,
+      "median": 264.02,
+      "min": 66.76,
+      "max": 335.05
+    },
+    "apple-m5": {
+      "runs": 50,
+      "median": 275.07,
+      "min": 67.46,
+      "max": 284.76
+    },
+    "apple-m5-max": {
+      "runs": 8,
+      "median": 606.52,
+      "min": 580.91,
+      "max": 630.71
+    },
+    "apple-m4-max": {
+      "runs": 134,
+      "median": 470.08,
+      "min": 196.57,
+      "max": 504.46
+    }
+  },
+  "raw_file_written": "data/raw/bench_blender-opendata_2026-11-30.csv"
+}

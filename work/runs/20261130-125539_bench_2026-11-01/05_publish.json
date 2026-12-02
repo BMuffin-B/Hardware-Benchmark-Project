@@ -1,0 +1,14 @@
+{
+  "run_id": "20261130-125539_bench_2026-11-01",
+  "raw_file": "data/raw/bench_2026-11-01.csv",
+  "raw_sha256": "92c4ff87b51e67240376915101c4c3798667f39af799b7c351e75c6caa5b9319",
+  "staged_at": "2026-11-30T12:55:39",
+  "rows_in": 100,
+  "rows_accepted": 99,
+  "rows_rejected": 0,
+  "rows_duplicate": 1,
+  "published_at": "2026-11-30T13:09:15",
+  "reviewer_verdict": "PASS",
+  "approved_by": "Team Member",
+  "database": "data/benchmarks.db"
+}

@@ -1,0 +1,44 @@
+{
+  "_about": "Published scoring rules. Every index is 100 x (part's result / reference part's result). The dashboard lets users change the weights; these are the defaults and the reasons for them.",
+  "reference_parts": {
+    "GPU": {
+      "component_id": "nv-rtx5070",
+      "why": "A current mid-range card at a common budget ($549). Scoring against a mainstream part makes 100 mean 'what a typical buyer gets', so 150 reads as 'half again as fast'. A flagship baseline would squash most parts into the 30-60 range."
+    },
+    "CPU": {
+      "component_id": "intel-ultra7-265k",
+      "why": "A current mid-to-upper desktop CPU ($394) with results for every CPU test, including gaming, so every index has a stated baseline. It is neither the fastest nor the slowest part in the set, which keeps the scale readable."
+    }
+  },
+  "default_weights": {
+    "gaming": 0.45,
+    "productivity": 0.35,
+    "efficiency": 0.20
+  },
+  "weight_rationale": {
+    "gaming": "Our main users (students and first-time builders) mostly buy GPUs and CPUs for games, so gaming carries the largest share.",
+    "productivity": "Most of the same users also render, compile or edit video for coursework, so productivity is a close second.",
+    "efficiency": "Power affects running cost, noise and PSU size. It matters, but buyers rank it below speed, so it gets the smallest share."
+  },
+  "presets": {
+    "Balanced (default)": {"gaming": 0.45, "productivity": 0.35, "efficiency": 0.20},
+    "Gaming first": {"gaming": 0.75, "productivity": 0.15, "efficiency": 0.10},
+    "Work and rendering": {"gaming": 0.10, "productivity": 0.70, "efficiency": 0.20},
+    "Quiet and efficient": {"gaming": 0.20, "productivity": 0.30, "efficiency": 0.50}
+  },
+  "rules": {
+    "missing_group": "If a part has no results in a group (for example, Mac chips have no gaming test), that group is left out and the remaining weights are scaled up to add to 1. The part is marked 'partial score'.",
+    "value_index": "Value = (overall score / price) compared with the reference part, x 100. Only calculated when the price is a component MSRP. Mac chips are sold only inside whole computers, so their value is not calculated.",
+    "projected": "Upcoming parts only have projected (rumour-based) estimates. They are scored so they can be compared, but are hidden from 'best value' and from rankings unless the user switches them on.",
+    "origin_priority": ["open-data", "review-approx", "generated", "projected"],
+    "origin_priority_why": "For each part and test, only results from the best available kind of source are used: public open data (real runs) beats demo approximations, which beat generated data, which beats projections. Lower-priority rows stay in the database but do not count, so demo values never dilute real ones.",
+    "index_cap": 200,
+    "index_cap_why": "No single test index can count for more than 200 (double the reference part). Without a cap, Mac chips scored over 400 on efficiency and their overall score was driven almost entirely by that one ratio. The uncapped index is still stored and shown.",
+    "stale_days": 365,
+    "thin_samples": 3
+  },
+  "validation": {
+    "max_reject_share": 0.25,
+    "allowed_origins": ["open-data", "review-approx", "generated", "projected"]
+  }
+}

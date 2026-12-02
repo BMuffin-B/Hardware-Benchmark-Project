@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "row accounting",
+      "passed": true,
+      "detail": "raw 17 = accepted 17 + rejected 0 + duplicates 0"
+    },
+    {
+      "check": "accepted rows trace to raw file",
+      "passed": true,
+      "detail": "17 rows traced"
+    },
+    {
+      "check": "accepted rows obey rules",
+      "passed": true,
+      "detail": "bounds, category and status all fine"
+    },
+    {
+      "check": "results recalculated independently",
+      "passed": true,
+      "detail": "125 results match"
+    },
+    {
+      "check": "test indices recalculated",
+      "passed": true,
+      "detail": "all indices match"
+    },
+    {
+      "check": "reference parts score 100",
+      "passed": true,
+      "detail": "every reference index is 100"
+    },
+    {
+      "check": "overall scores recalculated",
+      "passed": true,
+      "detail": "17 scores match"
+    },
+    {
+      "check": "no rejected row was accepted",
+      "passed": true,
+      "detail": "none"
+    }
+  ],
+  "warnings": []
+}

@@ -1,0 +1,83 @@
+Subject: Proposal for a hardware benchmarking and comparison tool
+
+
+1. Purpose
+
+
+This memo proposes a software tool that compares computer hardware components (CPUs, GPUs and storage drives, for example) using benchmark scores, specifications and price. The tool would help a buyer or analyst see how a part ranks against similar parts, and how much performance each price tier offers. It is modelled on existing sites such as UserBenchmark, with a clearer and more transparent scoring method.
+
+
+2. Problem
+
+
+A buyer comparing components today faces three difficulties:
+
+
+Benchmark results are scattered across reviews, forums and vendor sites, each using different tests and settings.
+Overall scores are often a single number with a hidden weighting, so it is hard to tell why one part ranks above another.
+Some ranking sites have been criticised for weighting results in ways that favour certain brands, and users have little means of checking this.
+
+
+The cost of these problems is poor purchasing decisions, wasted money and time spent cross-checking sources.
+
+
+3. Proposed system
+
+
+The tool will have three parts:
+
+
+Workflow. A pipeline that collects specifications and benchmark results, normalises them into a common format, calculates scores, and publishes a ranking. Each step is logged so results can be traced back to their source.
+Data. A database of components with specifications, prices, benchmark scores by test, and the date and settings of each test.
+Software. A web dashboard where users can filter by category and budget, compare two or more parts side by side, and see the scoring breakdown.
+
+
+4. Scoring method
+
+
+To address the transparency concern, the scoring will be open and adjustable:
+
+
+Each benchmark is scored against a reference part, so every score has a stated baseline.
+Weights for each test (for example, gaming, productivity or efficiency) are shown in the interface, and users can change them.
+The default weights and the reasons for them are published with the tool.
+Each result displays the number of samples and the date, so stale or thin data is visible.
+
+
+5. Data sources
+
+
+Published specification sheets from manufacturers, downloaded manually and cited.
+Open benchmark datasets or published review results, with their licence noted.
+Where real test data is not available, generated results for a fictional or illustrative set of components, clearly labelled as generated.
+
+
+The tool will not scrape copyrighted benchmark results from other sites without permission, as this could breach terms of service.
+
+
+6. Goals and measures of success
+
+
+The primary users are students, buyers and small analysts who need to compare hardware quickly. The tool will be judged successful if:
+
+
+A user can find the best-value part in a chosen category within three minutes.
+Every displayed score can be traced to its source and scoring weights.
+At least 80 per cent of test users say the ranking explanation was clear, based on a short survey.
+
+
+7. Risks and fallback
+
+
+Data availability. Real benchmark data may be limited. Fallback: use a smaller category (for example, one GPU generation) with generated, clearly labelled data.
+Scope creep. Adding more components or tests could delay delivery. Fallback: deliver one category first, then extend.
+Bias in weighting. Default weights may be disputed. Fallback: make weights adjustable and document the rationale.
+
+
+8. Next steps
+
+
+Choose one component category (for example, GPUs) and set a list of 8 to 10 products.
+Agree on the four to five tests and the default weights.
+Build a prototype pipeline and a single-page comparison view.
+Review the scoring method with the supervisor before expanding the dataset.

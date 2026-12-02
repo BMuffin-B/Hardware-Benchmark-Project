@@ -1,0 +1,14 @@
+{
+  "run_id": "20261130-140913_bench_blender-opendata-legacy-budget_2026-11-30",
+  "raw_file": "data/raw/bench_blender-opendata-legacy-budget_2026-11-30.csv",
+  "raw_sha256": "2a82f32c697096a987d9f7aceea17f57fa37397ff5e376e99f04ad539bc3f04e",
+  "staged_at": "2026-11-30T14:09:13",
+  "rows_in": 50,
+  "rows_accepted": 50,
+  "rows_rejected": 0,
+  "rows_duplicate": 0,
+  "published_at": "2026-11-30T14:12:05",
+  "reviewer_verdict": "PASS",
+  "approved_by": "Team Member",
+  "database": "data/benchmarks.db"
+}

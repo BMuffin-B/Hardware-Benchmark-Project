@@ -1,0 +1,9 @@
+{
+  "status": "OK",
+  "rows_in": 54,
+  "accepted": 52,
+  "rejected": 2,
+  "duplicates": [],
+  "warnings": [],
+  "reject_share": 0.037
+}

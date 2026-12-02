@@ -1,0 +1,7 @@
+2026-11-30T12:00:14 | pipeline        | start        | run 20261130-120014_bench_2026-11-01 on data/raw/bench_2026-11-01.csv
+2026-11-30T12:00:14 | pipeline        | start        | raw file sha256 92c4ff87b51e6724...; database has 0 published run(s)
+2026-11-30T12:00:14 | pipeline        | 1-check      | 100 data rows, all required columns present, no instruction-like text
+2026-11-30T12:00:14 | pipeline        | 2-clean      | accepted 99, rejected 0, exact duplicates dropped 1, warnings 0
+2026-11-30T12:00:14 | pipeline        | 3-score      | 116 component-test results from 99 measurements; 17 components scored
+2026-11-30T12:00:14 | pipeline        | 3-score      | STAGED. Next: reviewer check (verify + review.md), then a person approves publishing
+2026-11-30T12:00:17 | verify-script   | 4a-verify    | PASSED: 8/8 checks, 0 warning(s)

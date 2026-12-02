@@ -1,0 +1,14 @@
+2026-11-30T14:12:42 | pipeline        | start        | run 20261130-141242_bench_2026-11-15 on data/raw/bench_2026-11-15.csv
+2026-11-30T14:12:42 | pipeline        | start        | raw file sha256 2e416daf42062517...; database has 3 published run(s)
+2026-11-30T14:12:42 | pipeline        | 1-check      | 54 data rows, all required columns present, no instruction-like text
+2026-11-30T14:12:42 | pipeline        | 2-clean      | accepted 52, rejected 2, exact duplicates dropped 0, warnings 0
+2026-11-30T14:12:42 | pipeline        | 2-clean      | rejected raw line 19: unknown component 'GeForce RTX 5060 Ti' (not in the spec catalog; add its spec sheet first)
+2026-11-30T14:12:42 | pipeline        | 2-clean      | rejected raw line 41: result 24500 is outside the plausible range 100-10000 for Cinebench 2024, multi-core (typo or wrong unit?)
+2026-11-30T14:12:42 | pipeline        | 3-score      | 196 component-test results from 218 measurements; 70 components scored
+2026-11-30T14:12:42 | pipeline        | 3-score      | STAGED. Next: reviewer check (verify + review.md), then a person approves publishing
+2026-11-30T14:12:46 | verify-script   | 4a-verify    | PASSED: 8/8 checks, 9 warning(s)
+2026-11-30T14:13:22 | figure-reviewer | 4b-review    | VERDICT PASS: verify 8/8, 3 raw rows and 1 index hand-checked OK, 2 sensible rejections (3.7%), max move +0.7, projections only on upcoming parts
+2026-11-30T14:13:36 | main-session    | 4b-review    | figure-reviewer verdict: PASS
+2026-11-30T14:17:57 | pipeline        | 5-publish    | PUBLISHED to data/benchmarks.db: 52 measurements, 70 scores; approved by Team Member
+2026-11-30T14:18:55 | dashboard-tester | 6-dashboard  | OK: loads, no console errors (only a11y issue: form fields without label), data date 2026-11-29 matches DB, raw file bench_2026-11-15.csv shown, first screen complete, projections hidden by default and marked (projected) when shown, never picked as best value/fastest, CPU switch OK
+2026-12-02T15:03:38 | main-session    | privacy      | approver name replaced with 'Team Member' in this log, 05_publish.json and the database before uploading (no personal data in the project)

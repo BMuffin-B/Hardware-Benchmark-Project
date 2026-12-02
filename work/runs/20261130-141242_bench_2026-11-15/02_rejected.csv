@@ -1,0 +1,3 @@
+raw_line,component,test,result,reasons
+19,GeForce RTX 5060 Ti,gpu_4k_fps,38.2,unknown component 'GeForce RTX 5060 Ti' (not in the spec catalog; add its spec sheet first)
+41,Core Ultra 9 285K,cpu_cb2024_multi,24500,"result 24500 is outside the plausible range 100-10000 for Cinebench 2024, multi-core (typo or wrong unit?)"

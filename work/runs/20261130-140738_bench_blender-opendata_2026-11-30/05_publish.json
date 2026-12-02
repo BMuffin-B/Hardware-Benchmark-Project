@@ -1,0 +1,14 @@
+{
+  "run_id": "20261130-140738_bench_blender-opendata_2026-11-30",
+  "raw_file": "data/raw/bench_blender-opendata_2026-11-30.csv",
+  "raw_sha256": "b668bd87ed032737baaf6489e315f326e2a24206e2520baf8aeea720e71547fa",
+  "staged_at": "2026-11-30T14:07:38",
+  "rows_in": 17,
+  "rows_accepted": 17,
+  "rows_rejected": 0,
+  "rows_duplicate": 0,
+  "published_at": "2026-11-30T14:08:53",
+  "reviewer_verdict": "PASS",
+  "approved_by": "Team Member",
+  "database": "data/benchmarks.db"
+}

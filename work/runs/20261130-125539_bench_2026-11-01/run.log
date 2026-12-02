@@ -1,0 +1,14 @@
+2026-11-30T12:55:39 | pipeline        | start        | run 20261130-125539_bench_2026-11-01 on data/raw/bench_2026-11-01.csv
+2026-11-30T12:55:39 | pipeline        | start        | raw file sha256 92c4ff87b51e6724...; database has 0 published run(s)
+2026-11-30T12:55:39 | pipeline        | 1-check      | 100 data rows, all required columns present, no instruction-like text
+2026-11-30T12:55:39 | pipeline        | 2-clean      | accepted 99, rejected 0, exact duplicates dropped 1, warnings 0
+2026-11-30T12:55:39 | pipeline        | 3-score      | 116 component-test results from 99 measurements; 17 components scored
+2026-11-30T12:55:39 | pipeline        | 3-score      | STAGED. Next: reviewer check (verify + review.md), then a person approves publishing
+2026-11-30T12:55:44 | verify-script   | 4a-verify    | PASSED: 8/8 checks, 0 warning(s)
+2026-11-30T12:56:23 | figure-reviewer | 4b-review    | VERDICT PASS: verify 8/8, 3 raw-line checks and 1 index recompute match, 0 rejections, first run
+2026-11-30T12:56:34 | main-session    | 4b-review    | figure-reviewer verdict: PASS
+2026-11-30T13:09:15 | pipeline        | 5-publish    | PUBLISHED to data/benchmarks.db: 99 measurements, 17 scores; approved by Team Member
+2026-11-30T13:09:30 | main-session    | 6-dashboard  | SKIPPED Chrome DevTools MCP test: Node.js/npx not installed, MCP server unavailable. Fallback headless Streamlit check: latest test date 2026-10-28; GPU: errors=0 date_ok=True limits_line=True best_value=GeForce RTX 5070; CPU: errors=0 date_ok=True limits_line=True best_value=Core Ultra 7 265K
+2026-11-30T13:24:22 | dashboard-tester | 6-dashboard  | NOT TESTED: Chrome DevTools MCP could not launch (Google Chrome not installed); server at localhost:8501 responds 200/health ok; DB latest test_date 2026-10-28, latest run 20261130-125539_bench_2026-11-01; no screenshots taken
+2026-11-30T13:27:07 | dashboard-tester | 6-dashboard  | OK: page loads, 0 console errors/warnings, data date 2026-10-28 matches DB, source data/raw/bench_2026-11-01.csv matches latest run, best-value card and limits line present, CPU switch works
+2026-12-02T15:03:37 | main-session    | privacy      | approver name replaced with 'Team Member' in this log, 05_publish.json and the database before uploading (no personal data in the project)

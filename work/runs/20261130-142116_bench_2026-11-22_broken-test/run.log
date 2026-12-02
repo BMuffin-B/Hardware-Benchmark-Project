@@ -1,0 +1,3 @@
+2026-11-30T14:21:16 | pipeline        | start        | run 20261130-142116_bench_2026-11-22_broken-test on data/raw/bench_2026-11-22_broken-test.csv
+2026-11-30T14:21:16 | pipeline        | start        | raw file sha256 99a8adc0d937349b...; database has 4 published run(s)
+2026-11-30T14:21:16 | pipeline        | STOPPED      | the file contains text that reads like instructions to an agent (raw line(s) 6). Data is never treated as instructions; a person must inspect this file.

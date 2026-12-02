@@ -1,0 +1,12 @@
+2026-11-30T14:09:13 | pipeline        | start        | run 20261130-140913_bench_blender-opendata-legacy-budget_2026-11-30 on data/raw/bench_blender-opendata-legacy-budget_2026-11-30.csv
+2026-11-30T14:09:13 | pipeline        | start        | raw file sha256 2a82f32c697096a9...; database has 2 published run(s)
+2026-11-30T14:09:13 | pipeline        | 1-check      | 50 data rows, all required columns present, no instruction-like text
+2026-11-30T14:09:13 | pipeline        | 2-clean      | accepted 50, rejected 0, exact duplicates dropped 0, warnings 0
+2026-11-30T14:09:13 | pipeline        | 3-score      | 175 component-test results from 166 measurements; 67 components scored
+2026-11-30T14:09:13 | pipeline        | 3-score      | STAGED. Next: reviewer check (verify + review.md), then a person approves publishing
+2026-11-30T14:09:17 | verify-script   | 4a-verify    | PASSED: 8/8 checks, 9 warning(s)
+2026-11-30T14:10:02 | figure-reviewer | 4b-review    | VERDICT PASS: verify 8/8, 3 raw lines, 2 indices and 4 Open Data medians recomputed and match; GTX low scores expected
+2026-11-30T14:10:14 | main-session    | 4b-review    | figure-reviewer verdict: PASS
+2026-11-30T14:12:05 | pipeline        | 5-publish    | PUBLISHED to data/benchmarks.db: 50 measurements, 67 scores; approved by Team Member
+2026-11-30T14:13:33 | dashboard-tester | 6-dashboard  | OK: loads, 0 console errors/warnings, data date 2026-11-29 and raw file match DB, first screen and limits line present, CPU switch and Blender/oldest-first/release-date views work, GTX 1080 (2016) shown; minor UX issues: truncated part names in top cards, overlapping chart labels, full-page screenshots capture viewport only
+2026-12-02T15:03:38 | main-session    | privacy      | approver name replaced with 'Team Member' in this log, 05_publish.json and the database before uploading (no personal data in the project)

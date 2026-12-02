@@ -1,0 +1,324 @@
+{
+  "source": "Blender Open Data",
+  "url": "https://opendata.blender.org/snapshots/opendata-latest.zip",
+  "licence": "CC0 1.0 Universal (see LICENSE.txt)",
+  "part_set": "legacy-budget",
+  "snapshot_file": "opendata-latest.zip",
+  "snapshot_sha256": "38cf63652404a76d296d6b26ceeff325f93c2de1525b27a01e34f5249c3253f9",
+  "jsonl_in_zip": "opendata-2026-11-30-000000+0000.jsonl",
+  "downloaded": "2026-11-30",
+  "blender_version": "4.5.x",
+  "filters": [
+    "schema v4",
+    "Blender 4.5.x",
+    "exactly one compute device",
+    "device and backend listed in PART_SETS['legacy-budget']",
+    "all three scenes present with samples_per_minute > 0"
+  ],
+  "score": "per run: sum of samples_per_minute for monster, junkshop, classroom; per part: median of runs",
+  "records_kept": 8863,
+  "per_part": {
+    "nv-gtx1050ti": {
+      "runs": 73,
+      "median": 208.21,
+      "min": 85.18,
+      "max": 234.4
+    },
+    "nv-gtx1060-6gb": {
+      "runs": 62,
+      "median": 360.15,
+      "min": 248.76,
+      "max": 383.49
+    },
+    "nv-gtx1070": {
+      "runs": 78,
+      "median": 520.63,
+      "min": 126.85,
+      "max": 578.18
+    },
+    "nv-gtx1070ti": {
+      "runs": 25,
+      "median": 589.15,
+      "min": 539.86,
+      "max": 625.28
+    },
+    "nv-gtx1080": {
+      "runs": 81,
+      "median": 584.9,
+      "min": 498.37,
+      "max": 656.45
+    },
+    "nv-gtx1080ti": {
+      "runs": 63,
+      "median": 821.26,
+      "min": 254.24,
+      "max": 906.81
+    },
+    "nv-gtx1650": {
+      "runs": 146,
+      "median": 423.96,
+      "min": 114.0,
+      "max": 485.05
+    },
+    "nv-gtx1660s": {
+      "runs": 112,
+      "median": 748.03,
+      "min": 497.57,
+      "max": 802.09
+    },
+    "nv-gtx1660ti": {
+      "runs": 62,
+      "median": 743.01,
+      "min": 181.97,
+      "max": 809.55
+    },
+    "nv-rtx2060": {
+      "runs": 168,
+      "median": 1562.42,
+      "min": 249.72,
+      "max": 1856.51
+    },
+    "nv-rtx2060s": {
+      "runs": 109,
+      "median": 2059.72,
+      "min": 1476.56,
+      "max": 2279.69
+    },
+    "nv-rtx2070": {
+      "runs": 66,
+      "median": 2105.4,
+      "min": 1295.76,
+      "max": 2420.8
+    },
+    "nv-rtx2070s": {
+      "runs": 108,
+      "median": 2222.98,
+      "min": 1378.31,
+      "max": 2518.02
+    },
+    "nv-rtx2080": {
+      "runs": 41,
+      "median": 2279.51,
+      "min": 1917.95,
+      "max": 2566.78
+    },
+    "nv-rtx2080s": {
+      "runs": 43,
+      "median": 2291.25,
+      "min": 1649.41,
+      "max": 2381.95
+    },
+    "nv-rtx2080ti": {
+      "runs": 137,
+      "median": 2839.55,
+      "min": 902.51,
+      "max": 3287.25
+    },
+    "nv-rtx3050": {
+      "runs": 145,
+      "median": 1344.74,
+      "min": 547.91,
+      "max": 1678.95
+    },
+    "nv-rtx3060": {
+      "runs": 633,
+      "median": 2154.86,
+      "min": 256.36,
+      "max": 2500.9
+    },
+    "nv-rtx3060ti": {
+      "runs": 232,
+      "median": 2764.46,
+      "min": 798.9,
+      "max": 3205.98
+    },
+    "nv-rtx3070": {
+      "runs": 311,
+      "median": 3190.51,
+      "min": 2249.69,
+      "max": 3634.08
+    },
+    "nv-rtx3070ti": {
+      "runs": 118,
+      "median": 3494.45,
+      "min": 1899.73,
+      "max": 3741.84
+    },
+    "nv-rtx3080": {
+      "runs": 579,
+      "median": 4529.17,
+      "min": 1196.98,
+      "max": 5691.26
+    },
+    "nv-rtx3080ti": {
+      "runs": 209,
+      "median": 5323.08,
+      "min": 707.97,
+      "max": 6053.29
+    },
+    "nv-rtx3090": {
+      "runs": 630,
+      "median": 5412.21,
+      "min": 237.59,
+      "max": 6168.76
+    },
+    "nv-rtx3090ti": {
+      "runs": 139,
+      "median": 5552.78,
+      "min": 430.46,
+      "max": 6112.74
+    },
+    "nv-rtx4060": {
+      "runs": 439,
+      "median": 3181.92,
+      "min": 179.59,
+      "max": 3445.64
+    },
+    "nv-rtx4060ti": {
+      "runs": 332,
+      "median": 3940.76,
+      "min": 2289.92,
+      "max": 4114.46
+    },
+    "nv-rtx4070": {
+      "runs": 262,
+      "median": 5218.96,
+      "min": 1763.35,
+      "max": 5822.65
+    },
+    "nv-rtx4070s": {
+      "runs": 470,
+      "median": 6251.07,
+      "min": 211.49,
+      "max": 6936.27
+    },
+    "nv-rtx4070ti": {
+      "runs": 156,
+      "median": 6369.29,
+      "min": 4017.14,
+      "max": 7260.69
+    },
+    "nv-rtx4070tis": {
+      "runs": 253,
+      "median": 7116.08,
+      "min": 345.66,
+      "max": 8194.9
+    },
+    "nv-rtx4080": {
+      "runs": 219,
+      "median": 8388.14,
+      "min": 4883.06,
+      "max": 9155.75
+    },
+    "nv-rtx4080s": {
+      "runs": 239,
+      "median": 8419.17,
+      "min": 63.07,
+      "max": 9224.11
+    },
+    "amd-r5-3600": {
+      "runs": 156,
+      "median": 130.34,
+      "min": 52.52,
+      "max": 160.86
+    },
+    "amd-r5-5600": {
+      "runs": 130,
+      "median": 149.94,
+      "min": 100.31,
+      "max": 185.92
+    },
+    "amd-r5-5600x": {
+      "runs": 241,
+      "median": 151.25,
+      "min": 59.61,
+      "max": 200.84
+    },
+    "amd-r7-5700x": {
+      "runs": 424,
+      "median": 214.39,
+      "min": 57.18,
+      "max": 260.51
+    },
+    "amd-r7-5700x3d": {
+      "runs": 66,
+      "median": 186.8,
+      "min": 112.36,
+      "max": 234.54
+    },
+    "amd-r5-7600": {
+      "runs": 69,
+      "median": 198.08,
+      "min": 134.55,
+      "max": 246.38
+    },
+    "amd-r5-7600x": {
+      "runs": 144,
+      "median": 203.99,
+      "min": 57.56,
+      "max": 258.1
+    },
+    "amd-r5-7600x3d": {
+      "runs": 39,
+      "median": 239.78,
+      "min": 140.38,
+      "max": 242.21
+    },
+    "amd-r5-8600g": {
+      "runs": 24,
+      "median": 184.47,
+      "min": 45.74,
+      "max": 217.47
+    },
+    "amd-r5-9600x": {
+      "runs": 325,
+      "median": 262.65,
+      "min": 137.03,
+      "max": 296.79
+    },
+    "intel-i5-10400": {
+      "runs": 56,
+      "median": 115.86,
+      "min": 83.27,
+      "max": 136.61
+    },
+    "intel-i5-11400": {
+      "runs": 33,
+      "median": 125.77,
+      "min": 35.42,
+      "max": 148.06
+    },
+    "intel-i3-12100": {
+      "runs": 18,
+      "median": 105.42,
+      "min": 83.64,
+      "max": 123.52
+    },
+    "intel-i5-12400": {
+      "runs": 126,
+      "median": 154.34,
+      "min": 74.09,
+      "max": 212.42
+    },
+    "intel-i5-12600k": {
+      "runs": 121,
+      "median": 266.32,
+      "min": 127.38,
+      "max": 289.78
+    },
+    "intel-i5-13400": {
+      "runs": 96,
+      "median": 203.98,
+      "min": 41.61,
+      "max": 251.36
+    },
+    "intel-i5-14400": {
+      "runs": 55,
+      "median": 202.41,
+      "min": 50.66,
+      "max": 235.58
+    }
+  },
+  "runs_extract": "runs_extract_legacy-budget.csv",
+  "raw_file_written": "data/raw/bench_blender-opendata-legacy-budget_2026-11-30.csv"
+}

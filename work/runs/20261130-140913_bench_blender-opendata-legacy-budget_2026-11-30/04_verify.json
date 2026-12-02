@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "row accounting",
+      "passed": true,
+      "detail": "raw 50 = accepted 50 + rejected 0 + duplicates 0"
+    },
+    {
+      "check": "accepted rows trace to raw file",
+      "passed": true,
+      "detail": "50 rows traced"
+    },
+    {
+      "check": "accepted rows obey rules",
+      "passed": true,
+      "detail": "bounds, category and status all fine"
+    },
+    {
+      "check": "results recalculated independently",
+      "passed": true,
+      "detail": "175 results match"
+    },
+    {
+      "check": "test indices recalculated",
+      "passed": true,
+      "detail": "all indices match"
+    },
+    {
+      "check": "reference parts score 100",
+      "passed": true,
+      "detail": "every reference index is 100"
+    },
+    {
+      "check": "overall scores recalculated",
+      "passed": true,
+      "detail": "67 scores match"
+    },
+    {
+      "check": "no rejected row was accepted",
+      "passed": true,
+      "detail": "none"
+    }
+  ],
+  "warnings": [
+    "nv-gtx1050ti overall 3 is far from the reference (100); check its inputs",
+    "nv-gtx1060-6gb overall 6 is far from the reference (100); check its inputs",
+    "nv-gtx1070 overall 8 is far from the reference (100); check its inputs",
+    "nv-gtx1070ti overall 10 is far from the reference (100); check its inputs",
+    "nv-gtx1080 overall 9 is far from the reference (100); check its inputs",
+    "nv-gtx1080ti overall 13 is far from the reference (100); check its inputs",
+    "nv-gtx1650 overall 7 is far from the reference (100); check its inputs",
+    "nv-gtx1660s overall 12 is far from the reference (100); check its inputs",
+    "nv-gtx1660ti overall 12 is far from the reference (100); check its inputs"
+  ]
+}

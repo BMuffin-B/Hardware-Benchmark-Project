@@ -1,0 +1,12 @@
+2026-11-30T14:07:38 | pipeline        | start        | run 20261130-140738_bench_blender-opendata_2026-11-30 on data/raw/bench_blender-opendata_2026-11-30.csv
+2026-11-30T14:07:38 | pipeline        | start        | raw file sha256 b668bd87ed032737...; database has 1 published run(s)
+2026-11-30T14:07:38 | pipeline        | 1-check      | 17 data rows, all required columns present, no instruction-like text
+2026-11-30T14:07:38 | pipeline        | 2-clean      | accepted 17, rejected 0, exact duplicates dropped 0, warnings 0
+2026-11-30T14:07:38 | pipeline        | 3-score      | 125 component-test results from 116 measurements; 17 components scored
+2026-11-30T14:07:38 | pipeline        | 3-score      | STAGED. Next: reviewer check (verify + review.md), then a person approves publishing
+2026-11-30T14:07:43 | verify-script   | 4a-verify    | PASSED: 8/8 checks, 0 warning(s)
+2026-11-30T14:08:19 | figure-reviewer | 4b-review    | VERDICT PASS: verify 8/8, hand checks and all 17 open-data medians match the CC0 extract; M5 Max has only 8 runs
+2026-11-30T14:08:32 | main-session    | 4b-review    | figure-reviewer verdict: PASS
+2026-11-30T14:08:53 | pipeline        | 5-publish    | PUBLISHED to data/benchmarks.db: 17 measurements, 17 scores; approved by Team Member
+2026-11-30T14:09:45 | dashboard-tester | 6-dashboard  | OK: page loads, no console errors/warnings, data date 2026-11-29 matches DB, raw file bench_blender-opendata_2026-11-30.csv shown, best-value/score/date and limits line present, CPU switch works
+2026-12-02T15:03:37 | main-session    | privacy      | approver name replaced with 'Team Member' in this log, 05_publish.json and the database before uploading (no personal data in the project)
